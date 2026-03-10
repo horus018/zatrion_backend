@@ -1,24 +1,6 @@
-# README
+# Zatrion
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+### Home Page
+<img width="1349" height="642" alt="image" src="https://github.com/user-attachments/assets/0a15517f-a7c5-40ba-8fb9-d2b2aa103f1d" />
 
-Things you may want to cover:
-
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+#### V2 in development
